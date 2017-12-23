@@ -7,6 +7,7 @@ Commercial FEM software packages offer interfaces (user subroutines written in F
 ## Documentation
 - [Installation](Installation)
 - Quick Start Guide
+- Tensor Data Types
 - Functions
 - Examples
 
